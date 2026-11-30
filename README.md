@@ -253,5 +253,5 @@ Bu proje [MIT Lisansı](LICENSE) kapsamında lisanslanmıştır. Dilediğiniz gi
 ---
 
 <p align="center">
-  <sub>Tasarım ve kodlama: <b>Rewound</b> • Neo-brutalism ve bolca <code>box-shadow</code> ile üretildi ⚡</sub>
+  <sub>Tasarım ve kodlama: <b>Schweln</b> • Neo-brutalism ve bolca <code>box-shadow</code> ile üretildi ⚡</sub>
 </p>

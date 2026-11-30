@@ -21,14 +21,14 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Rewound | Full-Stack Developer",
+  title: "Schweln | Full-Stack Developer",
   description:
-    "Rewound - Full-Stack Developer & Software Engineer. Building clean, modern web and mobile applications with React, Next.js, and TypeScript.",
+    "Schweln - Full-Stack Developer & Software Engineer. Building clean, modern web and mobile applications with React, Next.js, and TypeScript.",
   keywords: [
     // Brand
-    "Rewound",
-    "Rewound Developer",
-    "Rewound Portfolio",
+    "Schweln",
+    "Schweln Developer",
+    "Schweln Portfolio",
     // Job Titles
     "Developer",
     "Full-Stack Developer",
@@ -63,22 +63,22 @@ export const metadata: Metadata = {
     "Web Geliştirici",
     "Mobil Geliştirici",
   ],
-  authors: [{ name: "Rewound" }],
-  creator: "Rewound",
+  authors: [{ name: "Schweln" }],
+  creator: "Schweln",
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "Rewound Portfolio",
-    title: "Rewound | Full-Stack Developer",
+    siteName: "Schweln Portfolio",
+    title: "Schweln | Full-Stack Developer",
     description:
       "Full-Stack Developer & Software Engineer. Building clean, modern web and mobile applications.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rewound | Developer",
+    title: "Schweln | Developer",
     description:
       "Full-Stack Developer & Software Engineer. Building clean, modern web and mobile applications.",
-    creator: "@rewound",
+    creator: "@schweln",
   },
   robots: {
     index: true,

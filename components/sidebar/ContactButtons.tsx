@@ -44,7 +44,7 @@ export function ContactButtons() {
         </div>
         {/* Contact - Neon Yellow */}
         <a
-          href="mailto:me@rewound.dev"
+          href="mailto:me@schweln.dev"
           className="flex-1 h-9 md:h-10 flex items-center justify-center gap-2 border-[2px] border-[#1a1a1a] bg-[#ccff00] hover:brightness-110 transition-all hover:-translate-y-1 hover:shadow-[4px_4px_0px_black] shadow-[2px_2px_0px_black]"
         >
           <Mail size={14} />
